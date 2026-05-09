@@ -1,0 +1,18 @@
+# Build artifacts
+/target
+**/*.rs.bk
+
+# Account / credential files (NEVER commit these)
+accounts.txt
+*.cookie
+*.session
+
+# Logs and runtime files
+*.log
+*.pid
+
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store
+*.swp

@@ -1,0 +1,11 @@
+# One cookie per line. Lines starting with # are ignored.
+# Format: rpow_session=<value>
+#
+# Cara dapat cookie:
+#   1. Login ke https://rpow2.com (magic link via email)
+#   2. Buka DevTools (F12) → Application → Cookies → api.rpow2.com
+#   3. Copy nilai dari cookie bernama `rpow_session`
+#   4. Paste di bawah, satu cookie per baris (tanpa tanda kutip)
+#
+# Contoh (dummy, bukan cookie asli):
+rpow_session=YOUR_COOKIE_VALUE_HERE
